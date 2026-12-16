@@ -8,9 +8,9 @@ This repository accompanies our study of lithium-ion battery state-of-health (SO
 
 Download the public datasets directly from their original repositories.
 
-| Dataset | Source | Download |
+| Dataset | Source | Link |
 | --- | --- | --- |
-| Dataset 1 | NASA Ames Prognostics Center of Excellence | [Data repository](https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/) · [Battery Data Set (ZIP)](https://phm-datasets.s3.amazonaws.com/NASA/5.+Battery+Data+Set.zip) |
+| Dataset 1 | NASA Ames Prognostics Center of Excellence | [Data repository](https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/) |
 | Dataset 2 | Xi’an Jiaotong University (XJTU) | [Zenodo record and data files](https://doi.org/10.5281/zenodo.10963339) |
 
 The raw measurements are hosted by the dataset providers. Please follow their terms of use and cite the original sources when using the data.
